@@ -1,0 +1,7 @@
+ukazatel,hodnota,jednotka,obdobi,zdroj_dokument,url,list_nebo_strana,poznamka
+Pohledávky za klienty (netto),65800.3,mil. CZK,31.12.2025,Výroční zpráva 2025 – rozvaha,https://www.fio.cz/docs/cz/Fio_banka_VZ_ZoV_2025.pdf,PDF s. 29 (řádek 4),v dokumentu v tis. Kč: 65 800 322
+z toho fyzické osoby,28833.1,mil. CZK,31.12.2025,Výroční zpráva 2025 – příloha 4.3,https://www.fio.cz/docs/cz/Fio_banka_VZ_ZoV_2025.pdf,PDF s. 58,členění na spotřebitelské úvěry vs. bydlení v této tabulce není
+Závazky vůči klientům (vklady),315147.6,mil. CZK,31.12.2025,Výroční zpráva 2025 – rozvaha,https://www.fio.cz/docs/cz/Fio_banka_VZ_ZoV_2025.pdf,PDF s. 29,v dokumentu v tis. Kč: 315 147 575
+Aktiva celkem (netto),344559.5,mil. CZK,31.12.2025,Výroční zpráva 2025 – rozvaha,https://www.fio.cz/docs/cz/Fio_banka_VZ_ZoV_2025.pdf,PDF s. 29,v dokumentu v tis. Kč: 344 559 521
+Celkový kapitálový poměr,34.68,%,31.12.2025,Povinně uveřejňované informace IV. čtvrtletí 2025 (aktualizace),https://www.fio.cz/docs/cz/FB2025_q4_priloha_1-aktualizace.xlsx,list EU KM1 ř. 7 sl. T,v souboru jako podíl 0.3468; období T odvozeno z názvu dokumentu
+Pákový poměr,6.22,%,31.12.2025,Povinně uveřejňované informace IV. čtvrtletí 2025 (aktualizace),https://www.fio.cz/docs/cz/FB2025_q4_priloha_1-aktualizace.xlsx,list EU KM1 ř. 14 sl. T,
