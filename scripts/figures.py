@@ -80,11 +80,11 @@ def f1_market_size(df):
     fig, ax = plt.subplots(figsize=(8, 4))
     ax.plot(s.index, s.values, color=C[0])
     ax.set_title("D1 Stav úvěrů domácnostem na spotřebu (MFI)")
-    ax.set_ylabel("mld. CZK")
+    ax.set_ylabel("mld. Kč")
     ax.set_ylim(bottom=0)
     growth = (s.iloc[-1] / s.iloc[0] - 1) * 100
     ax.annotate(
-        f"{s.index[-1]:%m/%Y}: {s.iloc[-1]:,.0f} mld. CZK\nzměna od {s.index[0]:%m/%Y}: {growth:+.0f} %".replace(
+        f"{s.index[-1]:%m/%Y}: {s.iloc[-1]:,.0f} mld. Kč\nzměna od {s.index[0]:%m/%Y}: {growth:+.0f} %".replace(
             ",", " "
         ),
         (0.02, 0.95),
@@ -149,8 +149,20 @@ def f3_structure(df):
             x, v / 2, f"{v:.0f}", ha="center", va="center", fontsize=8, color="#ffffff"
         )
     ax.set_title("D3 Podíl skupin bank na klientských úvěrech")
-    ax.set_ylabel("% (konec roku)")
-    ax.set_ylim(0, 100)
+    ax.set_ylabel("%")
+    ax.set_ylim(0, 108)
+    ax.set_yticks(range(0, 101, 20))
+    if "2021" in labels and "2022" in labels:
+        x = labels.index("2021") + 0.5
+        ax.axvline(x, color=INK2, lw=0.8, ls="--")
+        ax.text(
+            x + 0.1,
+            104,
+            "01/2022: přeřazení banky mezi skupinami",
+            fontsize=8,
+            color=INK2,
+            va="center",
+        )
     ax.legend(ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.08), fontsize=8)
     ax.grid(False)
     ax.tick_params(axis="x", labelsize=8)
@@ -167,6 +179,18 @@ def f4_npl(df):
     label_end(ax, sc, "", C[0])
     label_end(ax, sh, "", C[1])
     ax.set_title("D4 Podíl úvěrů v selhání na úvěrech obyvatelstvu")
+    brk = pd.Timestamp("2018-01-01")
+    ax.axvline(brk, color=INK2, lw=0.8, ls="--")
+    ax.annotate(
+        "2018: změna definice",
+        (brk, 0.97),
+        xycoords=("data", "axes fraction"),
+        xytext=(5, 0),
+        textcoords="offset points",
+        va="top",
+        fontsize=8,
+        color=INK2,
+    )
     ax.set_ylabel("%")
     ax.set_ylim(bottom=0)
     ax.legend(loc="upper right")
